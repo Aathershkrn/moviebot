@@ -1,6 +1,0 @@
-nltk
-requests
-pandas
-numpy
-beautifulsoup4
-scikit-learn
